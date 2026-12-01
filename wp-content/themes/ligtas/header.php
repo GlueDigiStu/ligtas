@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
+	<!--Analytics and Uptime Monitoring-->
+	<script
+    defer
+    src="https://app.ovrviw.com/js/analytics.min.js"
+    data-site="cd095186f71774154149abe9"
+></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
     <meta name="format-detection" content="telephone=no" />
